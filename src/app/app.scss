@@ -1,0 +1,120 @@
+@use '../styles/variables' as vars;
+
+// PROJECT CARDS
+
+.project-card {
+    background-color: #292C2F;
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: vars.$accent-color;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: vars.$secondary-text-color;
+    line-height: 1.6;
+}
+
+.project-link {
+    display: inline-block;
+    background-color: vars.$accent-color;
+    color: #1C1E20;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+.project-link:hover {
+    background-color: #A8C5AA;
+    color: #1C1E20;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+// CONTACT FORM
+
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: vars.$text-color;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    box-sizing: border-box;
+    background-color: #292C2F;
+    color: vars.$text-color;
+    border: 1px solid #44484A;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: vars.$accent-color;
+    box-shadow: 0 0 0 2px rgba(143, 175, 145, 0.15);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #777D7E;
+}
+
+.contact-form button {
+    background-color: vars.$accent-color;
+    color: #1C1E20;
+    border: none;
+    border-radius: 6px;
+    padding: 13px 26px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.contact-form button:hover {
+    background-color: #A8C5AA;
+    transform: translateY(-2px);
+}
+.contact-form input.ng-invalid.ng-touched,
+.contact-form textarea.ng-invalid.ng-touched{
+    border-color: #e53935;
+}
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}

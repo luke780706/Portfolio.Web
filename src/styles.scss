@@ -1,1 +1,106 @@
-/* You can add global styles to this file, and also import other style files */
+@use './styles/variables' as vars;
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: vars.$background-color;
+    color: vars.$text-color;
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+header {
+    padding-top: 80px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(230, 227, 220, 0.2);
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+header p {
+    font-size: 20px;
+    color: vars.$secondary-text-color;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: vars.$text-color;
+    margin-bottom: 24px;
+}
+
+.content-section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.highlight {
+    color: vars.$accent-color;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+#about p:not(.highlight) {
+    font-size: 16px;
+    color: vars.$secondary-text-color;
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+a {
+    text-decoration: none;
+    color: vars.$text-color;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: vars.$accent-color;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    gap: 32px;
+
+    margin-top: 32px;
+    padding: 16px 0;
+
+    background-color: vars.$background-color;
+}
+
+.github-link {
+    color: vars.$accent-color;
+    font-size: 15px;
+    margin-top: 12px;
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
