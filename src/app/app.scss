@@ -113,6 +113,12 @@
   transform: translateY(-2px);
 }
 
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
 .contact-form input.ng-invalid.ng-touched,
 .contact-form textarea.ng-invalid.ng-touched {
   border-color: #e53935;
@@ -122,6 +128,23 @@
   display: flex;
   align-items: center;
   gap: 20px;
+  flex-wrap: wrap;
+}
+
+// FOOTER
+
+.site-footer {
+  margin-top: 40px;
+  padding: 28px 0;
+  border-top: 1px solid rgba(230, 227, 220, 0.2);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  color: vars.$secondary-text-color;
+  font-size: 14px;
+  letter-spacing: 0.3px;
 }
 
 // MOBILE
@@ -129,5 +152,14 @@
 @media (max-width: 600px) {
   .project-card p {
     text-align: left;
+  }
+
+  .site-footer {
+    margin-top: 24px;
+    padding: 24px 0;
+  }
+
+  .site-footer p {
+    font-size: 12px;
   }
 }
